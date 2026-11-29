@@ -1,0 +1,16 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "ghuproxy",
+  "send_metrics": false,
+  "main": "src/index.ts",
+  "compatibility_date": "2026-11-01",
+  "workers_dev": true,
+  "preview_urls": false,
+  "observability": { "enabled": false },
+  "vars": {
+    "ROUTING_MODE": "auto",
+    "CACHE_TTL": "300",
+    "CACHE_MAX_BYTES": "262144",
+    "SHOW_NOTICE": "true"
+  }
+}

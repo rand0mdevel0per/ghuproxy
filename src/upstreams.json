@@ -1,0 +1,14 @@
+[
+  { "prefix": "gh", "hostname": "github.com", "kind": "page" },
+  { "prefix": "ghuc", "hostname": "raw.githubusercontent.com", "kind": "raw" },
+  { "prefix": "ghassets", "hostname": "github.githubassets.com", "kind": "asset" },
+  { "prefix": "avatars", "hostname": "avatars.githubusercontent.com", "kind": "image" },
+  { "prefix": "codeload", "hostname": "codeload.github.com", "kind": "download" },
+  { "prefix": "objects", "hostname": "objects.githubusercontent.com", "kind": "download" },
+  { "prefix": "release-assets", "hostname": "release-assets.githubusercontent.com", "kind": "download" },
+  { "prefix": "api", "hostname": "api.github.com", "kind": "api" },
+  { "prefix": "media", "hostname": "media.githubusercontent.com", "kind": "raw" },
+  { "prefix": "camo", "hostname": "camo.githubusercontent.com", "kind": "image" },
+  { "prefix": "user-images", "hostname": "user-images.githubusercontent.com", "kind": "image" },
+  { "prefix": "private-images", "hostname": "private-user-images.githubusercontent.com", "kind": "download" }
+]
